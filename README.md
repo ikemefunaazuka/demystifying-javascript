@@ -1,7 +1,7 @@
 # Demystifying JavaScript
 
 Companion code for the **Demystifying JavaScript** video series by **Precious Ikemefuna Azuka**:
-short, faceless explainers that show the bug, explain why it happens in plain words, and fix it with real, runnable code.
+short, explainers that show the bug, explain why it happens in plain words, and fix it with real, runnable code.
 
 Every episode has its own folder with a README, the exact code from the video and the output you should see.
 
