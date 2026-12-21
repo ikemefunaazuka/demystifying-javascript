@@ -1,0 +1,15 @@
+{
+    "name":  "day-01-serialization-json",
+    "version":  "1.0.0",
+    "description":  "Why JSON.stringify deletes your data - Demystifying JavaScript, Day 1",
+    "private":  true,
+    "scripts":  {
+                    "break":  "node break.js",
+                    "fix":  "node fix.js",
+                    "traps":  "node traps.js"
+                },
+    "dependencies":  {
+                         "zod":  "^4.6.7"
+                     },
+    "license":  "MIT"
+}
