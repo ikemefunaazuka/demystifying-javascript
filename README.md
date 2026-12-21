@@ -16,7 +16,7 @@ More days are added as the episodes are published.
 You need [Node.js](https://nodejs.org) 18 or newer.
 
 ```bash
-git clone https://github.com/<your-fork-or-this-repo>/demystifying-javascript.git
+git clone https://github.com/ikemefunaazuka/demystifying-javascript.git
 cd demystifying-javascript/day-01-serialization-json
 npm install
 npm run break   # see the bug

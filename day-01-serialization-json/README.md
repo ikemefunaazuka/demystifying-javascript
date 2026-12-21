@@ -19,7 +19,8 @@ Anything else is changed or dropped **without an error**:
 Needs Node.js 18 or newer.
 
 ```bash
-cd day-01-serialization-json
+git clone https://github.com/ikemefunaazuka/demystifying-javascript.git
+cd demystifying-javascript/day-01-serialization-json
 npm install
 npm run break   # the bug: the token disappears, the date comes back as a string, getFullYear() crashes
 npm run fix     # the fix: rebuild the Date, validate the payload with Zod
