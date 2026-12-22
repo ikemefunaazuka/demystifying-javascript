@@ -1,0 +1,12 @@
+{
+  "name": "day-02-defensive-programming",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crash Lab: break two order cards with bad data and see which one survives",
+  "author": "Precious Ikemefuna Azuka",
+  "license": "MIT",
+  "scripts": {
+    "break": "node break.js",
+    "test": "node --test"
+  }
+}

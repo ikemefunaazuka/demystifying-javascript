@@ -8,6 +8,7 @@ Every episode has its own folder with a README, the exact code from the video an
 | Day | Topic | Folder |
 |---|---|---|
 | 1 | Serialization and JSON: why `JSON.stringify` deletes your data | [`day-01-serialization-json`](day-01-serialization-json) |
+| 2 | Defensive programming: Crash Lab, a page you break on purpose | [`day-02-defensive-programming`](day-02-defensive-programming) |
 
 More days are added as the episodes are published.
 

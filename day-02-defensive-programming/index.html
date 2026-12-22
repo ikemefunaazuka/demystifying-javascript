@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crash Lab: break this page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="target" aria-hidden="true"></span>
+    <h1>Crash Lab</h1>
+    <p>Pick a broken order</p>
+  </header>
+
+  <main>
+    <div id="buttons" role="group" aria-label="Broken orders"></div>
+
+    <section class="cards" aria-live="polite">
+      <article id="careless" class="card">
+        <h2>Careless <span class="state"></span></h2>
+        <div class="body"></div>
+      </article>
+      <article id="careful" class="card">
+        <h2>Careful <span class="state"></span></h2>
+        <div class="body"></div>
+      </article>
+    </section>
+
+    <section class="code" aria-label="The code behind each card">
+      <div><h3>careless.js</h3><pre id="careless-code"></pre></div>
+      <div><h3 id="careful-file">careful.js</h3><pre id="careful-code"></pre></div>
+    </section>
+  </main>
+
+  <footer>Demystifying JavaScript, Day 2, by Precious Ikemefuna Azuka</footer>
+
+  <script src="orders.js"></script>
+  <script src="careless.js"></script>
+  <script src="careful.js"></script>
+  <script src="check-order.js"></script>
+  <script src="lab.js"></script>
+</body>
+</html>
